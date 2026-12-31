@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Annie W. — AI + Medicine Portfolio</title>
+  <meta name="description" content="Awards, achievements, and research portfolio for AI + medicine." />
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#111a33;
+      --line:rgba(255,255,255,.12);
+      --text:rgba(255,255,255,.92);
+      --muted:rgba(255,255,255,.70);
+      --link:#78e6ff;
+      --ok:#60ffa6;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--sans);
+      background:
+        radial-gradient(900px 520px at 12% 10%, rgba(120,230,255,.14), transparent 55%),
+        radial-gradient(900px 520px at 88% 18%, rgba(180,140,255,.14), transparent 55%),
+        radial-gradient(900px 520px at 55% 95%, rgba(96,255,166,.10), transparent 55%),
+        var(--bg);
+      color:var(--text);
+    }
+    a{color:var(--link); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:980px; margin:0 auto; padding:28px 18px 70px}
+    .top{
+      display:flex; gap:16px; flex-wrap:wrap; align-items:flex-end; justify-content:space-between;
+      padding:18px 18px;
+      border-bottom:1px solid var(--line);
+      background: rgba(0,0,0,.18);
+      position:sticky; top:0; backdrop-filter: blur(10px);
+      z-index:10;
+    }
+    h1{margin:0; font-size:20px}
+    .tag{font-size:12px; color:var(--muted)}
+    .btn{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.06);
+      color:var(--text);
+      padding:10px 12px;
+      border-radius:12px;
+      font-size:12px;
+      cursor:pointer;
+    }
+    .btn:hover{background: rgba(255,255,255,.10)}
+    .grid{display:grid; grid-template-columns:1fr; gap:14px; margin-top:18px}
+    .card{
+      background: rgba(17,26,51,.70);
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:16px;
+    }
+    h2{
+      margin:0 0 10px;
+      font-size:14px;
+      letter-spacing:.5px;
+      text-transform:uppercase;
+      color:rgba(255,255,255,.85);
+    }
+    ul{margin:8px 0 0 18px}
+    li{margin:8px 0; line-height:1.5}
+    .meta{
+      font-family:var(--mono);
+      font-size:12px;
+      color:var(--muted);
+      margin-top:6px;
+    }
+    .pill{
+      display:inline-block;
+      font-size:11px;
+      font-family:var(--mono);
+      padding:5px 9px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      margin-right:6px;
+      background: rgba(0,0,0,.12);
+    }
+    .pill.ok{border-color: rgba(96,255,166,.25)}
+    .abs{
+      margin-top:10px;
+      padding:12px;
+      border-radius:12px;
+      border:1px solid var(--line);
+      background: rgba(0,0,0,.18);
+      color:var(--muted);
+      font-size:13px;
+      line-height:1.55;
+    }
+    .links{
+      margin-top:10px;
+      display:flex; gap:10px; flex-wrap:wrap;
+      font-size:13px;
+    }
+    .links a{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.06);
+      padding:8px 10px;
+      border-radius:12px;
+      color:rgba(255,255,255,.88);
+    }
+    .links a:hover{background: rgba(255,255,255,.10); text-decoration:none}
+    .note{color:var(--muted); font-size:12px; margin-top:8px}
+    footer{margin-top:18px; color:var(--muted); font-size:12px; text-align:center}
+    code{font-family:var(--mono)}
+  </style>
+</head>
+
+<body>
+  <div class="top">
+    <div>
+      <h1>Annie W.</h1>
+      <div class="tag">AI + Medicine • AI/ML in Medicine • Responsible ML</div>
+    </div>
+    <div>
+      <button class="btn" onclick="downloadThisPage()">Download HTML</button>
+      <button class="btn" onclick="window.print()">Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <div class="grid">
+
+      <!-- QUICK LINKS -->
+      <section class="card">
+        <h2>Quick Links</h2>
+        <div class="links">
+          <a href="https://cambridge-research.org/" target="_blank">CCIR website</a>
+          <a href="https://www3.cs.stonybrook.edu/~icdm2025/index.html" target="_blank">ICDM 2025 website</a>
+        </div>
+        <div class="links">
+          <a href="IEEE ICDM_BioInfo Data Mining Paper.pdf" download>ICDM Paper</a>
+          <a href="IEEE Computing and AI Paper.pdf" download>Responsible AI Paper</a>
+          <a href="Cambridge Rethink AI Essay.pdf" download>Cambridge Re:think Essay</a>
+          <a href="USACO Computing Competition Platinum Award.png" download>USACO Platinum</a>
+        </div>
+        <div class="links">
+          <a href="Stanford_RNA_Modeling_Kaggle.py" download style="color: Green;">Python Code Example – Kaggle Competition</a>
+        </div>
+      </section>
+
+      <!-- AWARDS -->
+      <section class="card">
+        <h2>Awards & Achievements</h2>
+        <ul>
+          <li><b>USACO Platinum Division</b> <span class="pill ok">Algorithms</span></li>
+          <li><b>First-author IEEE research publications</b> (AI/ML in Medicine, Responsible AI)</li>
+          <li><b>International Conference of Data Mining 2025, Rising Star Young Researcher</b> — Presentation and peer-reviewed publication</li>
+	  <li><b>Kaggle Machine Learning Competition 2026, Silver Award (top 1.5%) </b> — Stanford RNA 3D Folding</li>
+	  <li><b>IEEE International Conference on Healthcare Informatic 2026, the Young Scholar Symposium</b> — Classifying High-Dimensional Transcriptional Gene Groups Using Machine Learning</li>
+          <li><b>CCIR / Cambridge Future Scholar</b> — Responsible AI research presentation at University of Cambridge</li>
+          <li><b>SAT 1570</b> (Math 800)</li>
+        </ul>
+      </section>
+
+      <!-- RESEARCH PAPER 1 -->
+      <section class="card">
+        <h2>Research Paper — AI/ML in Medicine</h2>
+        <div class="meta">IEEE ICDM 2025 • First Author</div>
+        <div><b>Machine Learning-Based Classification of Transcriptional Gene Groups for Cancer Prognosis</b></div>
+        <div class="links">
+          <a href="IEEE ICDM_BioInfo Data Mining Paper.pdf" download>Paper (PDF)</a>
+          <a href="IEEE ICDM BioInfo Data Mining Paper Acceptance.pdf" download>Acceptance</a>
+          <a href="International Conference of Data Mining (ICDM) Presentation Certificate.pdf" download>Certificate</a>
+          <a href="ML and BioInformatics Presentation in ICDB.pdf" download>Presentation-PPT</a>
+        </div>
+        <div class="abs">
+          <b>Abstract:</b>
+          Understanding how human tissues undergoing cancer treatment respond to low-dose ionizing radiation (LDIR) is critical for cancer diagnostic and treatment design. We present a machine learning-based framework to classify transcriptionally regulated gene groups using expression data from irradiated human skin. Five machine learning classifiers were tested: Mahalanobis distance, logistic regression, support vector machines, and k-nearest neighbors with correlation and Mahalanobis distances. A permutation test was used to assess classifier accuracy and biological separability. KNN with correlation distance emerged as the most robust method. We also discuss clinical applications in radiogenomics and propose future integration of RNA-seq data and graph neural networks to enhance model precision and biological insight.
+        </div>
+        <div class="abs">
+           <img src="ML Methods.png" alt="description">
+        </div>
+      </section>
+
+      <!-- RESEARCH PAPER 2 -->
+      <section class="card">
+        <h2>Research Paper — Responsible AI</h2>
+        <div class="meta">IEEE • First Author</div>
+        <div><b>Advancing Responsible AI: Applications of an Inherently Interpretable Machine Learning Modeling Approach</b></div>
+        <div class="links">
+          <a href="IEEE Computing and AI Paper.pdf" download>Paper (PDF)</a>
+          <a href="IEEE Computing and AI Paper Acceptance.pdf" download>Acceptance</a>
+        </div>
+        <div class="abs">
+          <b>Abstract:</b>
+          Interpretability is a core requirement for Responsible AI, particularly in high-stakes domains such as healthcare, finance, and public policy, where model decisions have direct consequences for individuals and communities. Although ensemble methods like XGBoost provide strong predictive performance, they often operate as black boxes that obscure the underlying decision process. In this study, we introduce a constrained variant of XGBoost that can be reformulated as a Generalized Linear Model (GLM), which allows clear separation and interpretation of both main effects and feature interactions. Experiments across benchmark datasets show that this simplified structure achieves accuracy comparable to standard gradient-boosted models while offering substantially improved interpretability and ease of model implementation. These findings demonstrate that strong predictive performance and transparency can be achieved simultaneously with simpler and smarter models, supporting the development of AI systems that people can understand and trust.
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="card">
+        <h2>Short About</h2>
+        <p class="note">
+          I’m interested in building medical AI systems that remain reliable under limited data and that clinicians and patients can understand and trust.
+        </p>
+      </section>
+
+      <footer>
+        Save this file as <b>annie_portfolio.html</b> and keep it in the same folder as all PDFs/images.
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    function downloadThisPage(){
+      const html = "<!doctype html>\n" + document.documentElement.outerHTML;
+      const blob = new Blob([html], {type:"text/html;charset=utf-8"});
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "annie_portfolio.html";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(()=>URL.revokeObjectURL(a.href), 500);
+    }
+  </script>
+</body>
+</html>
